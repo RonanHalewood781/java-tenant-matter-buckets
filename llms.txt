@@ -1,0 +1,19 @@
+# java-tenant-matter-buckets
+
+> A Java legal-tech service for tenant buckets, signed documents, deadlines, and credential offboarding.
+
+## What this repository proves
+
+User outcome: A compact Java workflow that gives each legal tenant a bucket and couples credential revocation with bucket removal.
+Use case: tenant-matter-storage
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `storage.object.presign`
+
+Infrai capabilities used: storage.bucket.create, storage.object.presign, account.keys.create, account.keys.revoke, storage.bucket.delete
+Runnable entry points: see README.md
+Verification sources: `src/test/LegalTechServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
